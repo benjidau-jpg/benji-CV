@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khanh (Benji) Dau - Professional Resume</title>
+    <!-- Use a universal, web-safe font stack for reliable rendering -->
+    <style>
+        :root {
+            --primary-color: #172554; /* Dark blue for primary text/headings */
+            --accent-color: #008080; /* Teal accent for links and dividers */
+            --text-color: #333;
+            --light-gray: #f4f4f4;
+            --max-width: 900px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px 0;
+            background-color: var(--light-gray); /* Subtle background for desktop */
+            color: var(--text-color);
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #fff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        /* Header Styles */
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 3px solid var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            margin: 0;
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+
+        .contact-info {
+            margin-top: 10px;
+            font-size: 0.95rem;
+            color: var(--text-color);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 20px;
+        }
+
+        .contact-info a {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .contact-info a:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+
+        /* Main Content Styles */
+        main section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            font-weight: 600;
+            padding-bottom: 5px;
+            border-bottom: 2px solid var(--light-gray);
+            margin-bottom: 15px;
+        }
+
+        /* Job/Project Entry Styles */
+        .entry {
+            margin-bottom: 25px;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin: 0;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            font-weight: 400;
+            margin: 0;
+            color: #555;
+        }
+
+        .dates, .gpa {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #555;
+            white-space: nowrap; /* Prevent dates from wrapping unnecessarily */
+        }
+
+        /* List Styles (Bullet Points) */
+        ul {
+            list-style: disc;
+            padding-left: 20px;
+            margin-top: 5px;
+            font-size: 0.95rem;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Specific styles for skills/summary/education */
+        .gpa {
+            margin-top: 5px;
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+
+        /* Responsiveness for mobile devices */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .entry-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .dates {
+                margin-top: 3px;
+                font-size: 0.85rem;
+            }
+
+            h2 {
+                font-size: 1.25rem;
+            }
+        }
+        
+        /* Print-friendly styles */
+        @media print {
+            body {
+                background-color: #fff;
+                color: #000;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+                margin: 0;
+                padding: 0;
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .contact-info a {
+                color: #000 !important;
+                text-decoration: none;
+            }
+            
+            /* Remove blue accent line for clean print */
+            header { border-bottom-color: #ccc; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Start Header Section: Name and Contact Info -->
+        <header>
+            <h1>Khanh (Benji) Dau</h1>
+            <div class="contact-info">
+                <!-- Update this address if it changes -->
+                <span>Boston, Massachusetts</span>
+                <span>|</span>
+                <span><a href="tel:+16178493428">+1-617-849-3428</a></span>
+                <span>|</span>
+                <span><a href="mailto:dau.k@northeastern.edu">dau.k@northeastern.edu</a></span>
+                <span>|</span>
+                <span><a href="https://www.linkedin.com/in/benji-dau-b1a36a257/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></span>
+            </div>
+        </header>
+        <!-- End Header Section -->
+
+        <main>
+            <!-- Start Education Section -->
+            <section id="education">
+                <h2>Education</h2>
+                <div class="entry">
+                    <div class="entry-header">
+                        <div class="entry-details">
+                            <p class="title">Northeastern University</p>
+                            <p class="subtitle">Bachelor of Arts in Communications Studies</p>
+                        </div>
+                        <span class="dates">Boston, Massachusetts | 9/2022 – 5/2025</span>
+                    </div>
+                    <p class="gpa">GPA: 3.2</p>
+                </div>
+            </section>
+            <!-- End Education Section -->
+
+            <!-- Start Professional Experience Section -->
+            <section id="experience">
+                <h2>Professional Experience</h2>
+                
+                <div class="entry">
+                    <div class="entry-header">
+                        <div class="entry-details">
+                            <p class="title">Civil Engineering Customer Services Co-op</p>
+                            <p class="subtitle">Boston Water and Sewer Commission</p>
+                        </div>
+                        <span class="dates">Boston, MA | 7/2023 – 12/2023</span>
+                    </div>
+                    <ul>
+                        <li>**Coordinated** closely with BWSC engineers on hundreds of diverse site plan projects, ensuring smooth workflow and execution.</li>
+                        <li>**Managed** the processing, sizing, and validation of utility plans submitted by engineers and contractors from various Boston engineering firms.</li>
+                        <li>**Conducted** targeted research to provide essential as-builts, historical maps, and detailed site plan information to engineers and professionals.</li>
+                        <li>**Reviewed and monitored** CAD files submitted by external partners, utilizing SolidWorks for technical assessment.</li>
+                        <li>**Supported** civil engineers and executive assistants by scheduling and organizing dye tests, inspections, and high-priority meetings with external firms.</li>
+                    </ul>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-header">
+                        <div class="entry-details">
+                            <p class="title">Customer Service Associate Co-op</p>
+                            <p class="subtitle">Global Experience Office, Northeastern University</p>
+                        </div>
+                        <span class="dates">Boston, MA | 7/2024 – 12/2024</span>
+                    </div>
+                    <ul>
+                        <li>**Supported** N.U.in, Global Scholars, and London Scholars students, parents, faculty, and staff by resolving complex inquiries about global programs.</li>
+                        <li>**Directed** all incoming phone calls, emails, and in-person requests to the correct administrative and academic departments at Northeastern University.</li>
+                        <li>**Organized and attended** on-campus events for the Global Scholars programs, facilitating logistical support and providing essential campus directions.</li>
+                        <li>**Informed** students and parents on study abroad opportunities, application processes, pre-departure orientation, and campus life resources.</li>
+                        <li>**Maintained and updated** student records and databases on platforms including ServiceNow and Slate for faculty, professors, and academic advisors.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- End Professional Experience Section -->
+
+            <!-- Start Student Organizations/Activities Section -->
+            <section id="organizations">
+                <h2>Student Organizations & Activities</h2>
+                
+                <div class="entry">
+                    <div class="entry-header">
+                        <p class="title">Northeastern Electric Racing (NER) - Mechanical Battery Powertrain Battery Box Team</p>
+                        <span class="dates">9/2024 – Present</span>
+                    </div>
+                    <ul>
+                        <li>**Designed and fabricated** the battery box for NER's electric vehicle, performing integrated powertrain system modeling using SolidWorks CAD.</li>
+                        <li>**Developed** critical safety features for the high-voltage battery enclosure to ensure Formula SAE Electric competition compliance, collaborating with 3 team members.</li>
+                        <li>**Optimized** the thermal management system for the battery pack to maintain its optimal operating temperature range.</li>
+                        <li>**Created** detailed CAD models for all battery box components, prioritizing weight minimization and structural integrity.</li>
+                        <li>**Coordinated** technical efforts with electrical and software teams to effectively integrate the complete battery system into the chassis.</li>
+                        <li>**Advised** the powertrain team lead on material selection for the battery box, balancing factors of weight, cost, and long-term durability.</li>
+                    </ul>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-header">
+                        <p class="title">American Society of Mechanical Engineers (ASME)</p>
+                        <span class="dates">1/2023 – 4/2023</span>
+                    </div>
+                    <ul>
+                        <li>**Participated** in weekly workshop meetings focused on Co-op preparation, practical machining techniques, and essential CAD design principles.</li>
+                        <li>**Engaged** in networking events, connecting directly with professional mechanical engineers from firms including Johnson & Johnson, Pratt & Whitney, Verkada, Tesla, and BOSE.</li>
+                        <li>**Attended** weekly CAD learning sessions led by the ASME president to enhance proficiency in using CAD on SolidWorks.</li>
+                    </ul>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-header">
+                        <p class="title">American Society of Civil Engineers (ASCE)</p>
+                        <span class="dates">1/2023 – 3/2023</span>
+                    </div>
+                    <ul>
+                        <li>**Engaged** with industry professionals and peers through regular chapter meetings, gaining a broader understanding of real-world civil engineering applications.</li>
+                        <li>**Connected** with practicing civil engineers from Nitsch Engineering, Tetra Tech, VHB, Vanderweil Engineers, and Bolder Engineering at dedicated networking events.</li>
+                        <li>**Gained** valuable insights into current industry trends, career pathways, and potential Co-op opportunities within civil engineering.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- End Student Organizations/Activities Section -->
+        </main>
+    </div>
+</body>
+</html>
